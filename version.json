@@ -1,8 +1,8 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2.0",
-    "url":  "https://github.com/1048258747/interview-handbook-updates/releases/latest/download/interview-handbook.apk",
-    "sha256":  "a7384bb308468edc91d618b8b134c4b1d17e3cc4f58e6fd64eec58af6f461910",
-    "size":  11567488,
-    "notes":  "绌哄３鐗堬細搴旂敤鍐呭鍏ュ唴瀹瑰寘"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "url": "https://github.com/1048258747/interview-handbook-updates/releases/latest/download/interview-handbook.apk",
+  "sha256": "a7384bb308468edc91d618b8b134c4b1d17e3cc4f58e6fd64eec58af6f461910",
+  "size": 11567488,
+  "notes": "空壳版：应用内导入内容包"
 }
